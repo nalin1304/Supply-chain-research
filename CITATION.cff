@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Evaluating multi-stage supply-chain decisions"
+message: "If you use this repository in research, please cite it using this metadata."
+type: software
+authors:
+  - family-names: Aggarwal
+    given-names: Nalin
+    orcid: "https://orcid.org/0009-0003-0307-9279"
+    website: "https://nalinaggarwal.me/"
+    affiliation: "Indian Institute of Management Mumbai (research intern)"
+repository-code: "https://github.com/nalin1304/Supply-chain-research"
+url: "https://nalinaggarwal.me/work/supply-chain-evaluation/"
+abstract: >-
+  One protocol grades forecasting, multi-objective optimization and disruption
+  simulation to the same standard on a public Indian freight network (Dalal, 2022).
+  Research from an internship at IIM Mumbai.
+keywords:
+  - operations research
+  - supply chain
+  - forecasting
+  - multi-objective optimization
+  - simulation
