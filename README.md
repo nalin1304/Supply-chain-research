@@ -1,8 +1,8 @@
 # Evaluating multi-stage supply-chain decisions
 
-Research from my internship at IIM Mumbai (supervisor: Dr. Nikhil Ghag). Manuscript submitted to the Asia-Pacific Journal of Operational Research.
+Research from my internship at IIM Mumbai (supervisor: Dr. Nikhil Ghag). A journal manuscript is in preparation.
 
-One protocol grades forecasting, multi-objective optimization and disruption simulation to the same standard, on a public Indian freight network (Dalal, 2022: 3 warehouses, 101 customers, 101,072 kg of demand).
+One protocol grades forecasting, multi-objective optimization and disruption simulation to the same standard, on a public Indian freight network (Dalal, 2022: 3 warehouses, 101 customers, 101,720 kg of demand).
 
 Two results:
 - An attention-LSTM looked cheaper than a naive forecast under its own safety-stock sizing (28.86 vs 34.10 per decision). Under one shared sizing rule it cost 136.7 versus 33.6.
@@ -90,6 +90,6 @@ If you use this framework or the dataset compilation in your research, please ci
   title={An Integrated Multi-Objective Optimization and Deep Reinforcement Learning Framework for Green, Resilient Supply Chain Management — Evidence from Indian Logistics Networks},
   author={Aggarwal, Nalin},
   year={2026},
-  note={Manuscript submitted to the Asia-Pacific Journal of Operational Research}
+  note={Manuscript in preparation}
 }
 ```
